@@ -1,0 +1,14 @@
+
+/* === Theme-based Images === */
+.portrait-dark {
+  display: none !important;
+}
+.portrait-light {
+  display: block !important;
+}
+[data-theme="dark"] .portrait-dark {
+  display: block !important;
+}
+[data-theme="dark"] .portrait-light {
+  display: none !important;
+}
