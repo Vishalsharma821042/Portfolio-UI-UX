@@ -142,7 +142,7 @@ const caseStudyData = {
         desc: `
           <p>Restructured the university's complex site architecture by simplifying a convoluted multi-level navigation system containing over 150 legacy pages. We conducted card-sorting exercises to reorganize links into intuitive main navigation pillars (Academics, Admissions, Campus Life, About Us, Research) and designed a sitemap that reduced navigation depth to a maximum of 3 levels.</p>
         `,
-        img: 'assets/images/sgvu-library.png',
+        img: 'images/sgvu-library.png',
         imgWidth: '214px',
         scroll: true,
         caption: 'Restructured Information Architecture exemplified in the clean services and resources layout of the "House of Wisdom" portal.'
@@ -161,7 +161,7 @@ const caseStudyData = {
             <div class="cs-flow-node highlight">Submit Application</div>
           </div>
         `,
-        img: 'assets/images/sgvu-admission.png',
+        img: 'images/sgvu-admission.png',
         imgWidth: '335px',
         scroll: true,
         caption: 'Redesigned Admission Procedure page outlining the structured, step-by-step graduation and post-graduation enrollment flows.'
@@ -179,7 +179,7 @@ const caseStudyData = {
         desc: `
           <p>Tested mid-fidelity prototypes with 10 active students and 5 prospective applicants. The tasks included finding the fee structure, submitting a mock inquiry, and accessing student grades. Usability metrics showed a 45% reduction in task completion times. Feedback also highlighted a need for clearer visual cues on terms and privacy agreements, which we incorporated in our subsequent iterations.</p>
         `,
-        img: 'assets/images/sgvu-privacy.png',
+        img: 'images/sgvu-privacy.png',
         imgWidth: '507px',
         scroll: true,
         caption: 'Redesigned Privacy Policy page with collapsible accordions, providing clear, transparent answers to students\' data privacy questions.'
@@ -189,7 +189,7 @@ const caseStudyData = {
         desc: `
           <p>Iterated on UI design patterns based on usability feedback. We refined the homepage layouts and program navigation cards. We replaced complex list directories with clean grid cards containing high-contrast typography, custom iconography, and micro-animations to improve searchability. The home dashboard layout was adjusted to offer quick-action widgets for the most frequent tasks, like Course Lookup and Portal Login.</p>
         `,
-        img: 'assets/images/sgvu-home.png',
+        img: 'images/sgvu-home.png',
         imgWidth: '168px',
         scroll: true,
         caption: 'Iterative redesign of the SGVU homepage and program dashboard, integrating key admission CTAs and a clean visual overview.'
@@ -200,11 +200,11 @@ const caseStudyData = {
           <p>The final high-fidelity screens present a polished, premium, and unified digital identity for SGVU. We introduced a modern color palette featuring deep university blue, clean slate gray, and crisp white spaces. We developed a comprehensive component library with responsive cards, dynamic search selectors, interactive tabs, maps, and responsive sliders. This ensures a consistent, high-performance experience across mobile, tablet, and desktop screens.</p>
         `,
         images: [
-          { src: 'assets/images/sgvu-home.png', width: '168px', scroll: true, caption: 'Redesigned Homepage & Admission Landing' },
-          { src: 'assets/images/sgvu-admission.png', width: '335px', scroll: true, caption: 'Redesigned Admission Procedure Flow' },
-          { src: 'assets/images/sgvu-library.png', width: '214px', scroll: true, caption: 'Redesigned "House of Wisdom" Library Page' },
-          { src: 'assets/images/sgvu-contact.png', width: '480px', scroll: true, caption: 'Redesigned Contact Us & Map Page' },
-          { src: 'assets/images/sgvu-privacy.png', width: '507px', scroll: true, caption: 'Redesigned Privacy Policy Collapsible Accordion' }
+          { src: 'images/sgvu-home.png', width: '168px', scroll: true, caption: 'Redesigned Homepage & Admission Landing' },
+          { src: 'images/sgvu-admission.png', width: '335px', scroll: true, caption: 'Redesigned Admission Procedure Flow' },
+          { src: 'images/sgvu-library.png', width: '214px', scroll: true, caption: 'Redesigned "House of Wisdom" Library Page' },
+          { src: 'images/sgvu-contact.png', width: '480px', scroll: true, caption: 'Redesigned Contact Us & Map Page' },
+          { src: 'images/sgvu-privacy.png', width: '507px', scroll: true, caption: 'Redesigned Privacy Policy Collapsible Accordion' }
         ]
       }
     ],
@@ -358,7 +358,7 @@ const caseStudyData = {
         desc: `
           <p>Designed a sitemap-centric, intuitive dashboard-first site structure to minimize cognitive load. The content is divided into four main hubs: User Dashboard, Course Classroom, Projects Hub, and Portfolio Gallery.</p>
         `,
-        img: 'assets/images/atheno-search.png',
+        img: 'images/atheno-search.png',
         caption: 'Structured sitemap-centric search page displaying course topics, filters, and duration tags.'
       },
       {
@@ -375,7 +375,7 @@ const caseStudyData = {
             <div class="cs-flow-node highlight">Receive Peer Review</div>
           </div>
         `,
-        img: 'assets/images/atheno-creator.png',
+        img: 'images/atheno-creator.png',
         caption: 'Frictionless course creator workflow, allowing instructors to build and distribute lessons.'
       },
       {
@@ -383,7 +383,7 @@ const caseStudyData = {
         desc: `
           <p>Created mid-fidelity wireframes verifying layout grids and dashboard navigation for course catalogs and project reviews.</p>
         `,
-        img: 'assets/images/atheno-login.png',
+        img: 'images/atheno-login.png',
         caption: 'Polished login welcome page layout with secure credentials login form.'
       },
       {
@@ -399,7 +399,7 @@ const caseStudyData = {
         desc: `
           <p>Refined the assignment dashboard, adding gamified elements (badges, progress indicators) to increase course completion rates.</p>
         `,
-        img: 'assets/images/atheno-dashboard.png',
+        img: 'images/atheno-dashboard.png',
         caption: 'High-fidelity Instructor Dashboard with comprehensive charts for Enrolment and Revenue tracking.'
       },
       {
@@ -408,11 +408,11 @@ const caseStudyData = {
           <p>Developed polished user interfaces using custom typography, rich visual spaces, and responsive layout guidelines.</p>
         `,
         images: [
-          { src: 'assets/images/atheno-login.png', caption: 'Welcome & Login Screen' },
-          { src: 'assets/images/atheno-dashboard.png', caption: 'Instructor Dashboard Overview' },
-          { src: 'assets/images/atheno-search.png', caption: 'Dynamic Course Search & Filters' },
-          { src: 'assets/images/atheno-creator.png', caption: 'Instructor Course Creation Center' },
-          { src: 'assets/images/atheno-classroom.png', caption: 'Interactive Video Classroom Player' }
+          { src: 'images/atheno-login.png', caption: 'Welcome & Login Screen' },
+          { src: 'images/atheno-dashboard.png', caption: 'Instructor Dashboard Overview' },
+          { src: 'images/atheno-search.png', caption: 'Dynamic Course Search & Filters' },
+          { src: 'images/atheno-creator.png', caption: 'Instructor Course Creation Center' },
+          { src: 'images/atheno-classroom.png', caption: 'Interactive Video Classroom Player' }
         ]
       }
     ],
@@ -566,7 +566,7 @@ const caseStudyData = {
         desc: `
           <p>Redesigned product categorization and filter navigation menus to ensure users find items in 3 taps or fewer.</p>
         `,
-        img: 'assets/images/vyera-search.png',
+        img: 'images/vyera-search.png',
         imgWidth: '382px',
         scroll: true,
         caption: 'Restructured catalog search layout with responsive grid listings and side filters.'
@@ -585,7 +585,7 @@ const caseStudyData = {
             <div class="cs-flow-node highlight">Order Success Screen</div>
           </div>
         `,
-        img: 'assets/images/vyera-detail.png',
+        img: 'images/vyera-detail.png',
         caption: 'Product details page detailing customer reviews summary and ratings bars.'
       },
       {
@@ -593,7 +593,7 @@ const caseStudyData = {
         desc: `
           <p>Created high-fidelity mobile wireframes to structure search inputs, filter overlays, and product detail cards.</p>
         `,
-        img: 'assets/images/vyera-dashboard.png',
+        img: 'images/vyera-dashboard.png',
         caption: 'Seller Dashboard layout featuring orders table list and categories metrics.'
       },
       {
@@ -609,7 +609,7 @@ const caseStudyData = {
         desc: `
           <p>Iterated on payment confirmation layouts and wishlist indicators to increase user confidence and purchase conversions.</p>
         `,
-        img: 'assets/images/vyera-edit.png',
+        img: 'images/vyera-edit.png',
         caption: 'High-fidelity product edit panel detailing reviews statistics and sizing grids.'
       },
       {
@@ -618,11 +618,11 @@ const caseStudyData = {
           <p>Designed high-fidelity mobile screens using a clean, modern aesthetic, soft borders, and spacious product listings.</p>
         `,
         images: [
-          { src: 'assets/images/vyera-home.png', width: '257px', scroll: true, caption: 'Vyre E-commerce Homepage Mockup' },
-          { src: 'assets/images/vyera-search.png', width: '382px', scroll: true, caption: 'Catalog Search Grid & Filters' },
-          { src: 'assets/images/vyera-detail.png', caption: 'Customer Ratings & Reviews Details' },
-          { src: 'assets/images/vyera-dashboard.png', caption: 'Vyre Shop Seller Dashboard' },
-          { src: 'assets/images/vyera-edit.png', caption: 'Product Catalog Management Console' }
+          { src: 'images/vyera-home.png', width: '257px', scroll: true, caption: 'Vyre E-commerce Homepage Mockup' },
+          { src: 'images/vyera-search.png', width: '382px', scroll: true, caption: 'Catalog Search Grid & Filters' },
+          { src: 'images/vyera-detail.png', caption: 'Customer Ratings & Reviews Details' },
+          { src: 'images/vyera-dashboard.png', caption: 'Vyre Shop Seller Dashboard' },
+          { src: 'images/vyera-edit.png', caption: 'Product Catalog Management Console' }
         ]
       }
     ],
@@ -793,7 +793,7 @@ const caseStudyData = {
             <div class="cs-flow-node highlight">Submit Replenish Order</div>
           </div>
         `,
-        img: 'assets/images/medicore-inventory.png',
+        img: 'images/medicore-inventory.png',
         caption: 'Inventory Management dashboard outlining medical items list and stock management filters.'
       },
       {
@@ -801,7 +801,7 @@ const caseStudyData = {
         desc: `
           <p>Created low-fidelity and mid-fidelity interactive wireframes to validate layout grid structures. Placed components strategically for optimal single-hand tablet usage in fast-paced hospital wards.</p>
         `,
-        img: 'assets/images/medicore-welcome.png',
+        img: 'images/medicore-welcome.png',
         caption: 'Medicore Welcome page split screen for roles selection (Patient, Staff, Admin).'
       },
       {
@@ -809,7 +809,7 @@ const caseStudyData = {
         desc: `
           <p>Conducted usability testing sessions with 8 active medical students to measure task success rates and system usability. Iterated on custom sidebar visibility and input verification checks based on round feedback.</p>
         `,
-        img: 'assets/images/medicore-profile.png',
+        img: 'images/medicore-profile.png',
         caption: 'Nurse/Staff Schedule & Profile Dashboard displaying schedule list, vitals summary, and clinical logs.'
       },
       {
@@ -817,7 +817,7 @@ const caseStudyData = {
         desc: `
           <p>Refined the visual patterns for doctor lookups and appointment booking layouts. Replaced the flat layout with segmented controls and geographic proximity filters to increase overall booking completion rates.</p>
         `,
-        img: 'assets/images/medicore-dashboard.png',
+        img: 'images/medicore-dashboard.png',
         caption: 'Primary Doctor Dashboard tracking appointments calendar list and patient vitals charts.'
       },
       {
@@ -826,21 +826,21 @@ const caseStudyData = {
           <p>Developed polished user interfaces using custom teal palettes, clean typography, and spacious grids. Designed highly accessible dashboards tailored to both desktop and tablet environments.</p>
         `,
         images: [
-          { src: 'assets/images/medicore-welcome.png', caption: 'Medicore Welcome & Role Selection Screen' },
-          { src: 'assets/images/medicore-dashboard.png', caption: 'Medicore Doctor/Staff Dashboard' },
-          { src: 'assets/images/medicore-find-doctors.png', caption: 'Patient Portal - Find Trusted Doctors' },
-          { src: 'assets/images/medicore-inventory.png', caption: 'Hospital Inventory Management Dashboard' },
-          { src: 'assets/images/medicore-profile.png', caption: 'Nurse/Staff Schedule & Profile Dashboard' }
+          { src: 'images/medicore-welcome.png', caption: 'Medicore Welcome & Role Selection Screen' },
+          { src: 'images/medicore-dashboard.png', caption: 'Medicore Doctor/Staff Dashboard' },
+          { src: 'images/medicore-find-doctors.png', caption: 'Patient Portal - Find Trusted Doctors' },
+          { src: 'images/medicore-inventory.png', caption: 'Hospital Inventory Management Dashboard' },
+          { src: 'images/medicore-profile.png', caption: 'Nurse/Staff Schedule & Profile Dashboard' }
         ]
       }
     ],
     features: ['Medical Courses', 'Video Lessons', 'Case Studies', 'Quizzes', 'Progress Dashboard', 'Healthcare Awareness'],
     images: {
-      hifiWireframe: { src: 'assets/images/medicore-welcome.png', alt: 'Medicore Welcome & Role Selection Screen' },
-      prototype: { src: 'assets/images/medicore-dashboard.png', alt: 'Medicore Staff Dashboard with Appointments & Patient Records' },
+      hifiWireframe: { src: 'images/medicore-welcome.png', alt: 'Medicore Welcome & Role Selection Screen' },
+      prototype: { src: 'images/medicore-dashboard.png', alt: 'Medicore Staff Dashboard with Appointments & Patient Records' },
       finalScreens: [
-        { src: 'assets/images/medicore-find-doctors.png', alt: 'Medicore Patient Homepage — Find Trusted Doctors' },
-        { src: 'assets/images/medicore-inventory.png', alt: 'Medicore Inventory Management Dashboard' }
+        { src: 'images/medicore-find-doctors.png', alt: 'Medicore Patient Homepage — Find Trusted Doctors' },
+        { src: 'images/medicore-inventory.png', alt: 'Medicore Inventory Management Dashboard' }
       ]
     },
     results: [
@@ -869,7 +869,7 @@ function initCaseStudyTriggers() {
     trigger.addEventListener('click', () => {
       const projectKey = trigger.getAttribute('data-case-study');
       openCaseStudy(projectKey);
-    });
+    };
   });
 }
 
@@ -927,7 +927,7 @@ function getCsHeroBgClass(heroTitle) {
 function renderCsHeroContent(heroTitle) {
   switch (heroTitle) {
     case 'SGVU Website':
-      return `<img src="assets/images/svgu.png" alt="Suresh Gyan Vihar University" class="sgvu-cover-img">`;
+      return `<img src="images/svgu.png" alt="Suresh Gyan Vihar University" class="sgvu-cover-img cs-lightbox-trigger">`;
 
     case 'Atheno':
       return `
@@ -1172,6 +1172,8 @@ function initLightbox() {
       showNextImage();
     }
   });
+
+  setupCaseStudyLightbox();
 }
 
 function setupCaseStudyLightbox() {
@@ -1180,9 +1182,9 @@ function setupCaseStudyLightbox() {
 
   lightboxImages.forEach((img, idx) => {
     img.style.cursor = 'zoom-in';
-    img.addEventListener('click', () => {
+    img.onclick = () => {
       openLightbox(idx);
-    });
+    };
   });
 
   // Update navigation button visibility
