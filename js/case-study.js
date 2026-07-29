@@ -869,7 +869,7 @@ function initCaseStudyTriggers() {
     trigger.addEventListener('click', () => {
       const projectKey = trigger.getAttribute('data-case-study');
       openCaseStudy(projectKey);
-    };
+    });
   });
 }
 
